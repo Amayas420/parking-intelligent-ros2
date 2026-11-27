@@ -117,6 +117,7 @@ parking_intelligent_ws/
         ├── models/
         └── config/
             └── parameters.yaml
+   
 - sensor_node.py : lecture des détections.
 - controller_node.py : décisions et machine à états.
 - barrier_node.py : commande de la barrière.
